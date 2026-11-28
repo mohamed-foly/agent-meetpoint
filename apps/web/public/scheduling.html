@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="referrer" content="no-referrer" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Scheduling guide · Agent Meetpoint</title>
+    <script>
+      const destination = new URL('./', location.href);
+      destination.search = location.search;
+      destination.searchParams.set('view', 'Guide');
+      destination.searchParams.set('topic', 'scheduling');
+      destination.hash = 'guide-scheduling';
+      location.replace(destination.href);
+    </script>
+  </head>
+  <body>
+    <main>
+      <h1>Scheduling guide</h1>
+      <p>The scheduling guide is now part of the workspace Guide.</p>
+      <a href="./?view=Guide&amp;topic=scheduling#guide-scheduling">Open the scheduling guide</a>
+      <noscript><p>The interactive workspace requires JavaScript. Full scheduling instructions are also in the project README and docs/SCHEDULER.md.</p></noscript>
+    </main>
+  </body>
+</html>
